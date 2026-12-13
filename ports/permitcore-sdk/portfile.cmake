@@ -2,7 +2,7 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO permitCore-spec/permitcore-sdk-cpp
     REF "v${VERSION}"
-    SHA512 b05f3f159ed646e233cb9db3160063dda7db7cae2523673628741ec07cb9ac5bdc2134ce6e8647cd0bca986356b89fd30887d15b8951c39a7a157ce824ece099
+    SHA512 dcc78e799d2dbe1e61c92f6b49ebf2ef4c8ee1edc07943aeda9571c992b08b25d6ee413e089f255b14e2a101a6c97f6e19aa447dd836d78be5e2758b5a80cafc
     HEAD_REF main
 )
 

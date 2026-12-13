@@ -1,9 +1,9 @@
 {
   "name": "permitcore-sdk",
-  "version": "2.1.1",
+  "version": "2.2.0",
   "port-version": 0,
   "description": "Official C++ client for PermitCore licensing, floating seats, usage reporting, device removal and trusted signed offline authorization.",
-  "homepage": "https://permitcore.dev",
+  "homepage": "https://permitcore.dev/docs/getting-started",
   "license": "MIT",
   "dependencies": [
     "curl",
